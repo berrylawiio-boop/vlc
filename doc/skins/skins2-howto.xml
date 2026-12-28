@@ -36,7 +36,7 @@ website</ulink>.
 <authorgroup>
   <author>
   <firstname>Olivier</firstname>
-  <surname>Teulière</surname>
+  <surname>Teuli&#232;re</surname>
   </author>
 </authorgroup>
 
@@ -86,7 +86,7 @@ difficulty to understand how VLC skins work.</para>
 
 <para>The XML file used for the VLC skins follows a predefined DTD. You can find this DTD <ulink url="http://git.videolan.org/gitweb.cgi?p=vlc.git;a=blob;f=share/skins2/skin.dtd;hb=HEAD">in VLC Git</ulink>, and its reading is strongly advised, since it contains the default values used for the parameters. A skin that does not follow the DTD with which VLC was compiled won't be loaded by VLC (and it might even crash it...).</para>
 
-<para>For a better undestanding of what follows, you should have a look at the DTD <!--(the last version is available on <ulink url="FIXME">TODO</ulink>) -->and/or at an example of valid XML skin<!-- TODO: link to the current DTD -->.</para>
+<para>For a better understanding of what follows, you should have a look at the DTD <!--(the last version is available on <ulink url="FIXME">TODO</ulink>) -->and/or at an example of valid XML skin<!-- TODO: link to the current DTD -->.</para>
 
 <para>OK, let's go for an enumeration of the different tags and their attributes:</para>
 
@@ -100,7 +100,7 @@ difficulty to understand how VLC skins work.</para>
     </sect3>
     <sect3 id="themetooltipfont">
       <title>tooltipfont</title>
-      <para>Identifiant of a <link linkend="Font">Font</link> or <link linkend="BitmapFont">BitmapFont</link>, used for the tooltips (beware that any character not present in a <link linkend="BitmapFont">BitmapFont</link> will be printed as a space, so will be invisible). The default value uses a font provided with VLC, so you don't need to provide it with your skin.</para>
+      <para>Identifier of a <link linkend="Font">Font</link> or <link linkend="BitmapFont">BitmapFont</link>, used for the tooltips (beware that any character not present in a <link linkend="BitmapFont">BitmapFont</link> will be printed as a space, so will be invisible). The default value uses a font provided with VLC, so you don't need to provide it with your skin.</para>
       <para>Default value: defaultfont</para>
     </sect3>
     <sect3 id="thememagnet">
@@ -152,7 +152,7 @@ difficulty to understand how VLC skins work.</para>
   <para>Associates a bitmap file (usually in PNG format) with an identifiant (=name) that will be used by the various controls. Obviously, you need one Bitmap tag for each bitmap file you have.</para>
   <sect3 id="bitmapid">
     <title>id</title>
-    <para>Identifiant of the bitmap that will be used with controls. Two bitmaps cannot have the same id.</para>
+    <para>Identifier of the bitmap that will be used with controls. Two bitmaps cannot have the same id.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="bitmapfile">
@@ -189,7 +189,7 @@ difficulty to understand how VLC skins work.</para>
   <para>Declares a portion of bitmap, that will be used with controls in the same way as a regular Bitmap. A SubBitmap tag can only be placed inside a <link linkend="Bitmap">Bitmap</link> tag, and references implicitly the same file. SubBitmaps are very convenient when a file contains images for several controls. (This tag was not available before VLC 0.8.5).</para>
   <sect3 id="subbitmapid">
     <title>id</title>
-    <para>Identifiant of the portion of bitmap that will be used with controls. It must be unique in the whole skin.</para>
+    <para>Identifier of the portion of bitmap that will be used with controls. It must be unique in the whole skin.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="subbitmapx">
@@ -233,7 +233,7 @@ difficulty to understand how VLC skins work.</para>
   <para>Declares a font to be used in a <link linkend="Text">Text</link> or <link linkend="Playtree">Playtree</link>.</para>
   <sect3 id="fontid">
     <title>id</title>
-    <para>Identifiant of the font that will be used with controls.</para>
+    <para>Identifier of the font that will be used with controls.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="fontfile">
@@ -253,12 +253,12 @@ difficulty to understand how VLC skins work.</para>
   <para><!--TODO--></para>
   <sect3 id="bitmapfontid">
     <title>id</title>
-    <para>Identifiant of the font that will be used with controls.</para>
+    <para>Identifier of the font that will be used with controls.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="bitmapfontfile">
     <title>file</title>
-    <para>This is the file containing a bitmap font, à la Winamp.</para>
+    <para>This is the file containing a bitmap font, &#224; la Winamp.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="bitmapfonttype">
@@ -442,7 +442,7 @@ difficulty to understand how VLC skins work.</para>
   <para>The following attributes are common to all the controls (Image, Button, Checkbox, Text, Slider, RadialSlider, Playlist, Playtree, Video)</para>
   <sect3 id="attrid">
     <title>id</title>
-    <para>Identifiant of the control. Currently unused.</para>
+    <para>Identifier of the control. Currently unused.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="visible">
@@ -521,7 +521,7 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">Common attributes</link>.</para>
   <sect3 id="image">
     <title>image</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="imagewidth">
@@ -563,17 +563,17 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="buttonup">
     <title>up</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the button is up.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the button is up.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="buttondown">
     <title>down</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the button is down.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the button is down.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="buttonover">
     <title>over</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the button.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the button.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="buttonaction">
@@ -594,32 +594,32 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="up1">
     <title>up1</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is up in the first state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is up in the first state.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="down1">
     <title>down1</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is down in the first state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is down in the first state.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="over1">
     <title>over1</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the checkbox in the first state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the checkbox in the first state.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="up2">
     <title>up2</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is up in the second state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is up in the second state.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="down2">
     <title>down2</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is down in the second state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the checkbox is down in the second state.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="over2">
     <title>over2</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the checkbox in the second state.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the checkbox in the second state.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="state">
@@ -655,7 +655,7 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="textfont">
     <title>font</title>
-    <para>Identifiant of a <link linkend="Font">Font</link> or <link linkend="BitmapFont">BitmapFont</link> (beware that any character not present in the <link linkend="BitmapFont">BitmapFont</link> will be printed as a space, so will be invisible).</para>
+    <para>Identifier of a <link linkend="Font">Font</link> or <link linkend="BitmapFont">BitmapFont</link> (beware that any character not present in the <link linkend="BitmapFont">BitmapFont</link> will be printed as a space, so will be invisible).</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="texttext">
@@ -696,17 +696,17 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="sliderup">
     <title>up</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the slider cursor is up.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the slider cursor is up.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="sliderdown">
     <title>down</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the slider cursor is down.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the slider cursor is down.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="sliderover">
     <title>over</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the slider cursor.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used when the mouse is over the slider cursor.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="sliderpoints">
@@ -748,7 +748,7 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="sbg_image">
     <title>image</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>; image containing the sub-images used to draw the background of the slider.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>; image containing the sub-images used to draw the background of the slider.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="nbhoriz">
@@ -779,7 +779,7 @@ difficulty to understand how VLC skins work.</para>
   <para>See the <link linkend="commattr">common attributes</link>.</para>
   <sect3 id="sequence">
     <title>sequence</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link> containing the list of images of the different positions of the slider, concatenated vertically.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link> containing the list of images of the different positions of the slider, concatenated vertically.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="nbimages">
@@ -851,7 +851,7 @@ difficulty to understand how VLC skins work.</para>
   </sect3>
   <sect3 id="playlistfont">
     <title>font</title>
-    <para>Identifiant of a <link linkend="Font">Font</link> tag.</para>
+    <para>Identifier of a <link linkend="Font">Font</link> tag.</para>
     <para><emphasis>Required.</emphasis></para>
   </sect3>
   <sect3 id="var">
@@ -861,7 +861,7 @@ difficulty to understand how VLC skins work.</para>
   </sect3>
   <sect3 id="bgimage">
     <title>bgimage</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link>, used as the background image. When no bitmap is specified, the background will be filled using the <link linkend="bgcolor1">bgcolor1</link> and <link linkend="bgcolor2">bgcolor2</link> attributes.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link>, used as the background image. When no bitmap is specified, the background will be filled using the <link linkend="bgcolor1">bgcolor1</link> and <link linkend="bgcolor2">bgcolor2</link> attributes.</para>
     <para>Default value: none</para>
   </sect3>
   <sect3 id="fgcolor">
@@ -897,15 +897,15 @@ difficulty to understand how VLC skins work.</para>
   </sect3>
   <sect3 id="itemimage">
     <title>itemimage</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link> shown to the left of a leaf (playlist item).</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link> shown to the left of a leaf (playlist item).</para>
  </sect3>
   <sect3 id="openimage">
     <title>openimage</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link> shown to the left of a node, when it is expanded.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link> shown to the left of a node, when it is expanded.</para>
  </sect3>
  <sect3 id="closedimage">
     <title>closedimage</title>
-    <para>Identifiant of a <link linkend="Bitmap">Bitmap</link> shown to the left of a node, when it is retracted.</para>
+    <para>Identifier of a <link linkend="Bitmap">Bitmap</link> shown to the left of a node, when it is retracted.</para>
  </sect3>
 </sect2>
 
